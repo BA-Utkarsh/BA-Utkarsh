@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 110" role="img" aria-label="Utkarsh Yenurkar">
+  <defs>
+    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#58a6ff">
+        <animate attributeName="stop-color" values="#58a6ff;#bc8cff;#7ee787;#ffa657;#58a6ff" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="0.5" stop-color="#bc8cff">
+        <animate attributeName="stop-color" values="#bc8cff;#7ee787;#ffa657;#58a6ff;#bc8cff" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="1" stop-color="#7ee787">
+        <animate attributeName="stop-color" values="#7ee787;#ffa657;#58a6ff;#bc8cff;#7ee787" dur="8s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+  </defs>
+  <text x="450" y="54" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="42" font-weight="700" fill="url(#sweep)" text-anchor="middle" letter-spacing="1">Utkarsh Yenurkar</text>
+  <text x="450" y="88" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" fill="#8b949e" text-anchor="middle" letter-spacing="3">— SR. TECHNICAL SPECIALIST · 10+ YRS · COMPILERS · 3D · AI —</text>
+</svg>
